@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Água Limpa Piscinas - Manutenção e Cuidados Profissionais</title>
+  <style>
+    /* RESET BÁSICO */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header, section {
+      padding: 60px 20px;
+    }
+
+    /* HEADER / HERO */
+    header {
+      background: linear-gradient(to right, #00bcd4, #0097a7);
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    header a {
+      background: white;
+      color: #0097a7;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      background: #e0f7fa;
+    }
+
+    /* SERVIÇOS */
+    .servicos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .servico {
+      background: #f1f1f1;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 250px;
+      max-width: 300px;
+      transition: 0.3s;
+    }
+
+    .servico:hover {
+      background: #e0f7fa;
+    }
+
+    .servico h3 {
+      color: #0097a7;
+      margin-bottom: 10px;
+    }
+
+    /* VANTAGENS */
+    .vantagens {
+      background: #e0f7fa;
+      text-align: center;
+    }
+
+    .vantagens ul {
+      list-style: none;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    .vantagens li {
+      padding: 10px;
+      font-size: 1.1rem;
+    }
+
+    /* DEPOIMENTOS */
+    .depoimentos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .depoimento {
+      flex: 1 1 250px;
+      background: #f9f9f9;
+      border-left: 5px solid #00bcd4;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 300px;
+    }
+
+    .depoimento p {
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+
+    .depoimento span {
+      font-weight: bold;
+      color: #0097a7;
+    }
+
+    /* CONTATO */
+    .contato {
+      background: #0097a7;
+      color: white;
+      text-align: center;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+      margin: 0 auto;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    button {
+      background: #00bcd4;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #008c9e;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #006064;
+      color: white;
+    }
+
+    /* RESPONSIVIDADE */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .servicos, .depoimentos {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- SEÇÃO 1: HERO / SOBRE -->
+  <header>
+    <h1>Água Limpa Piscinas</h1>
+    <p>Especialistas em manutenção, limpeza e tratamento de piscinas. 
+       Cuidamos da sua piscina para que você aproveite momentos de lazer com tranquilidade e segurança!</p>
+    <a href="#contato">Solicite um Orçamento</a>
+  </header>
+
+  <!-- SEÇÃO 2: SERVIÇOS -->
+  <section class="servicos">
+    <div class="servico">
+      <h3>Limpeza Completa</h3>
+      <p>Remoção de sujeiras, folhas e resíduos para manter a água sempre cristalina.</p>
+    </div>
+    <div class="servico">
+      <h3>Tratamento Químico</h3>
+      <p>Controle de pH, cloro e alcalinidade para garantir a saúde dos banhistas.</p>
+    </div>
+    <div class="servico">
+      <h3>Manutenção Preventiva</h3>
+      <p>Verificação de bombas, filtros e sistemas hidráulicos.</p>
+    </div>
+    <div class="servico">
+      <h3>Reforma e Revestimento</h3>
+      <p>Reparos em azulejos, rejuntes e pintura para revitalizar sua piscina.</p>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3: VANTAGENS -->
+  <section class="vantagens">
+    <h2>Por que escolher a Água Limpa?</h2>
+    <ul>
+      <li>✅ Atendimento rápido e personalizado</li>
+      <li>✅ Profissionais qualificados e experientes</li>
+      <li>✅ Equipamentos e produtos de alta qualidade</li>
+      <li>✅ Pacotes mensais com ótimo custo-benefício</li>
+      <li>✅ Atendimento residencial e comercial</li>
+    </ul>
+  </section>
+
+  <!-- SEÇÃO 4: DEPOIMENTOS -->
+  <section class="depoimentos">
+    <div class="depoimento">
+      <p>“Minha piscina nunca esteve tão limpa! Atendimento excelente e pontual.”</p>
+      <span>— Carlos A.</span>
+    </div>
+    <div class="depoimento">
+      <p>“Serviço impecável e produtos de qualidade. Recomendo 100%.”</p>
+      <span>— Marina L.</span>
+    </div>
+    <div class="depoimento">
+      <p>“Ótimo custo-benefício, pessoal muito profissional.”</p>
+      <span>— José F.</span>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 5: CONTATO -->
+  <section class="contato" id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Solicite seu orçamento sem compromisso!</p>
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <input type="tel" placeholder="Seu telefone">
+      <textarea placeholder="Digite sua mensagem..."></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Água Limpa Piscinas — Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
